@@ -25,7 +25,7 @@ Developer focused on **Rust**, **Linux** environments, and **Android** tinkering
 
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| [adaptive-pi](https://github.com/a2559fb/adaptive-pi) | 资源感知、经验驱动的异构智能计算运行时（基于 Pi Extension + SDK） | TypeScript | Experimental |
+| [adaptive-pi](https://github.com/a2559fb/adaptive-pi) | 面向有限上下文模型、支持持续任务状态与异构计算的 Agent 运行时（基于 Pi Extension + SDK） | TypeScript | Experimental |
 
 ### Tools & Templates
 
