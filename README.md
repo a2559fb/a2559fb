@@ -7,11 +7,12 @@ Developer focused on **Rust**, **Linux** environments, and **Android** tinkering
 
 ## Featured Projects
 
-### Rust
+### Rust & Desktop
 
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | [CEMCL](https://github.com/a2559fb/CEMCL) | A custom Minecraft: Java Edition launcher | Rust, Slint | Active |
+| [hoyo-launcher](https://github.com/a2559fb/hoyo-launcher) | 面向 Linux 的原生 miHoYo 游戏聚合启动器 | Rust, GTK4 | Active |
 | [api-proxy](https://github.com/a2559fb/api-proxy) | 最小化反代，支持 workbuddy / qoder | Rust | Active |
 
 ### Linux & Android
@@ -32,6 +33,7 @@ Developer focused on **Rust**, **Linux** environments, and **Android** tinkering
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | [latex-math-exam-template](https://github.com/a2559fb/latex-math-exam-template) | LaTeX 中文数学试卷模板，版式参考北京市（海淀区）高中数学试卷 | TeX | Maintained |
+| [tier-list](https://github.com/a2559fb/tier-list) | hoyo tier list maker | JavaScript | Active |
 | [gphoto_fixer](https://github.com/a2559fb/gphoto_fixer) | A small Python tool for cleaning up a Google Photos Takeout export | Python | Utility |
 | [pi-ustc-subscription](https://github.com/a2559fb/pi-ustc-subscription) | 把中国科大「词元计划」封装成 Pi 的订阅 provider | TypeScript | Active |
 
